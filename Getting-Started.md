@@ -1,4 +1,4 @@
-# Check out [Examples](insert_url) in the sidebar.
+# Check out [Examples](https://github.com/jsaasta/Froj/wiki/Examples) in the sidebar.
 
 ## The simplest way to get started:
 * [Download the .jar under releases](https://github.com/jsaasta/Froj/releases/tag/stable)
